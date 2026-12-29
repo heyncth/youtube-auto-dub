@@ -9,12 +9,28 @@ description = "Automated YouTube video dubbing and subtitling pipeline"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
+authors = [
+    { name = "Nguyen Cong Thuan Huy", email = "nguyencongthuanhuy@gmail.com" },
+]
+keywords = ["youtube", "dubbing", "subtitles", "whisper", "tts", "translation"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
 dependencies = [
     "faster-whisper>=1.1",
     "torch>=2.0",
     "yt-dlp>=2024.12.0",
     "soundfile>=0.12",
-    "edge-tts>=6.0",
+    "edge-tts>=7.3.0",
     "httpx>=0.27",
     "beautifulsoup4>=4.12",
     "numpy>=1.26",
@@ -23,6 +39,11 @@ dependencies = [
 
 [project.scripts]
 youtube-auto-dub = "youtube_auto_dub.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/heyncth/youtube-auto-dub"
+Repository = "https://github.com/heyncth/youtube-auto-dub"
+Issues = "https://github.com/heyncth/youtube-auto-dub/issues"
 
 [project.optional-dependencies]
 dev = [
